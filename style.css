@@ -3,14 +3,13 @@ body{
 }
 
 nav{
-  
     top: 0;
     left: 0;
     width: 100%;
     display: flex;
     justify-content:space-between;
     align-items: center;
-    padding: 30px 150px;
+   
 }
 
 nav ul{
