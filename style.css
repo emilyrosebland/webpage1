@@ -2,6 +2,25 @@ body{
     background-color: aquamarine;
 }
 
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 30px 150px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 5em;
+    margin-right: 25em;
+    list-style: none;
+}
+
 h3{
     text-align: center;
 }
