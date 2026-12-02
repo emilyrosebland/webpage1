@@ -59,6 +59,12 @@ h5{
     text-align: center;
     font-size: 45px;
 }
+p{
+    displaty: flex;
+    Text-align: left;
+    flex: 1;
+    line-height: 1.5;
+}
 
 li{
     text-align: center;
