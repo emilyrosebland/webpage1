@@ -60,9 +60,7 @@ h5{
     text-align: center;
     font-size: 45px;
 }
-img{
-    float: left;
-}
+
  .about-content{
     display: flex;
     align-items: flex-start;
