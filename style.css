@@ -66,6 +66,14 @@ h5{
     align-items: flex-start;
     gap: 10%;
  }
+ .about-content img{
+    width: 40%;
+    height: auto;
+    float: none;
+ }
+ p{
+    flex: 1;
+ }
 
 li{
     text-align: center;
