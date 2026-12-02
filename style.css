@@ -62,6 +62,9 @@ h5{
 img{
     float: left;
 }
+.box{
+    height: 500px;
+}
 
 li{
     text-align: center;
