@@ -15,7 +15,7 @@ nav{
 nav ul{
     display: flex;
     justify-content: center;
-    gap: 5em;
+    gap: 15%;
     margin-right: 25em;
     list-style: none;
 }
