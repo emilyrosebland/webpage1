@@ -19,7 +19,7 @@ nav {
 nav h1 {
     color: white;
     font-size: 25px;
-    position: absolute;
+    position: flex;
     left: 5%;
 }
 
