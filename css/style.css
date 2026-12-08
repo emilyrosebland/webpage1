@@ -1,7 +1,7 @@
 body{
     background-color: rgb(23, 66, 86);
     margin: 0;
-    padding-top: 95px;
+    padding-top: 20px;
 }
 
 nav {
@@ -74,6 +74,10 @@ h5{
     text-align: center;
     font-size: 45px;
 }
+h6{
+    text-align: left;
+    font-size: 30px;
+}
 
  .about-content{
     display: flex;
@@ -93,4 +97,18 @@ h5{
 li{
     text-align: center;
     list-style-type: none;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    width: 100%;
+}
+
+.gallery-grid img {
+    width: 100%;
+    aspect-ratio: 3/2;
+    object-fit: cover;
+    display: block;
+
 }
