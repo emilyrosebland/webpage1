@@ -19,7 +19,8 @@ nav {
 nav h1 {
     color: white;
     font-size: 25px;
-    position: flex;
+    position: absolute;
+    margin: 0;
     left: 5%;
 }
 
@@ -27,7 +28,8 @@ nav ul {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 3em;
+    gap: 25px;
+    flex-wrap: wrap;
     list-style: none;
     margin: 0;
     padding: 0;
