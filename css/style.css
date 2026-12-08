@@ -1,5 +1,7 @@
 body{
-    background-color: rgb(33, 92, 120);
+    background-color: rgb(23, 66, 86);
+    margin: 0;
+    padding-top: 95px;
 }
 
 nav {
@@ -8,28 +10,26 @@ nav {
     left: 0;
     width: 100%;
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     padding: 15px 5%;
     box-sizing: border-box;
-    background-color: rgb(33, 92, 120);
+    background-color: rgb(37, 98, 124);
     z-index: 1000;
 }
 
 nav h1 {
     color: white;
     font-size: 25px;
-    position: absolute;
     margin: 0;
-    left: 5%;
+    white-space: nowrap;
 }
 
 nav ul {
     display: flex;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: center;
-    gap: 25px;
-    flex-wrap: wrap;
+    gap: 1.5em;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -41,11 +41,41 @@ nav ul a {
     font-size: 22px;
 }
 
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 30px 150px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 5em;
+    margin-right: 25em;
+    list-style: none;
+}
+
+nav ul a{
+    color: white;
+    padding: 5px 15px;
+    border-radius: 5px;
+    transition: 0.3 ease;
+    font-size: 32px;
+    text-decoration: none;
+}
+
 nav > a{
     font-size: 32px;
     color: white;
     text-decoration: none;
 }
+
+
 section{
     color: white;
     padding: 10%;
