@@ -19,6 +19,7 @@ nav {
 }
 
 nav h1 {
+    font-family: 'Arial', sans-serif;
     color: white;
     font-size: 25px;
     margin: 0;
@@ -36,12 +37,14 @@ nav ul {
 }
 
 nav ul a {
+    font-family: 'Arial', sans-serif;
     color: white;
     text-decoration: none;
     font-size: 22px;
 }
 
 nav > a{
+    font-family: 'Arial', sans-serif;
     font-size: 32px;
     color: white;
     text-decoration: none;
@@ -53,22 +56,26 @@ section{
 }
 
 h1{
+    font-family: 'Arial', sans-serif;
     color: white;
     text-align: left;
 }
 h2,h4,h5{
+    font-family: 'Arial', sans-serif;
     color: white;
     text-align: center;
     font-size: 45px;
 }
 
 h3{
+    font-family: 'Arial', sans-serif;
     color: white;
     text-align: center;
     font-size: 25px;
 }
 
 h6{
+    font-family: 'Arial', sans-serif;
     color: white;
     text-align: left;
     font-size: 30px;
@@ -85,16 +92,19 @@ h6{
     float: none;
  }
  p{
+    font-family:sans-serif;
     flex: 1;
     font-size: 20px;
  }
  p1{
+    font-family:sans-serif;
     flex: 1;
     font-size: 20px;
     text-align: center;
  }
 
 li{
+    font-family: 'Arial', sans-serif;
    color: white;
     text-align: center;
     list-style-type: none;
