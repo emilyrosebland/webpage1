@@ -61,7 +61,7 @@ h1{
     text-align: left;
 }
 h2,h4,h5{
-    font-family: 'Arial', sans-serif;
+    font-family: Fugaz One, sans-serif;
     color: white;
     text-align: center;
     font-size: 45px;
@@ -92,7 +92,7 @@ h6{
     float: none;
  }
  p{
-    font-family:sans-serif;
+    font-family: 
     flex: 1;
     font-size: 20px;
  }
