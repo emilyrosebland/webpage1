@@ -59,6 +59,7 @@ h1{
     text-align: left;
 }
 h2{
+    color: white;
     text-align: center;
     font-size: 45px;
 }
@@ -69,10 +70,12 @@ h3{
     font-size: 25px;
 }
 h4{
+    color: white;
     text-align: center;
     font-size: 45px;
 }
 h5{
+    color: white;
     text-align: center;
     font-size: 45px;
 }
