@@ -41,13 +41,11 @@ nav ul a {
     font-size: 22px;
 }
 
-
 nav > a{
     font-size: 32px;
     color: white;
     text-decoration: none;
 }
-
 
 section{
     color: white;
@@ -58,7 +56,7 @@ h1{
     color: white;
     text-align: left;
 }
-h2{
+h2,h4,h5{
     color: white;
     text-align: center;
     font-size: 45px;
@@ -69,16 +67,7 @@ h3{
     text-align: center;
     font-size: 25px;
 }
-h4{
-    color: white;
-    text-align: center;
-    font-size: 45px;
-}
-h5{
-    color: white;
-    text-align: center;
-    font-size: 45px;
-}
+
 h6{
     color: white;
     text-align: left;
